@@ -1,4 +1,152 @@
 {
-  "project": "לגו",
-  "app": "בוא נתחיל"
+  "project": "מפת אוטובוסים",
+  "app": "ניהול תחבורה",
+  "header": {
+    "language": "שפה",
+    "theme": "ערכת נושא",
+    "editorMode": "מצב עריכה",
+    "menu": "תפריט ראשי",
+    "links": "קישורי המערכת",
+    "designDocs": "תיעוד מערכת העיצוב"
+  },
+  "languages": {
+    "en": "English",
+    "he": "עברית"
+  },
+  "themes": {
+    "light": "בהיר",
+    "dark": "כהה",
+    "gradianto-nature": "גרדיאנטו ירוק",
+    "gradianto-fuchsia": "גרדיאנטו פוקסיה כהה",
+    "gradianto-ocean": "גרדיאנטו אוקיינוס",
+    "gradianto-midnight": "גרדיאנטו כחול חצות"
+  },
+  "schedule": {
+    "bus": "אוטובוס",
+    "route": "קו",
+    "stops": "תחנות",
+    "timeline": "ציר זמן",
+    "timelineActual": "{{bus}}: נסיעה מתוכננת למעלה, נסיעה מדומה בפועל למטה; איחור של כ־{{delay}} דקות. כתום עד אדום מציין איחור הולך וגדל.",
+    "timelinePending": "{{bus}}: נסיעה מתוכננת למעלה; נסיעה מדומה בפועל תופיע לאחר היציאה.",
+    "forecastStops": "צפי הגעה לתחנות: {{stops}}.",
+    "forecastLegend": "קו בהיר יותר ועיגולים: צפי הגעה",
+    "demoDelayLegend": "איחור מדומה: מעל דקה כתום, מעל 2 כתום־אדום, מעל 3 כמעט אדום, מעל 4 אדום",
+    "oneHour": "שעה אחת",
+    "twoHours": "שעתיים",
+    "threeHours": "שלוש שעות",
+    "title": "לוח זמני אוטובוסים",
+    "timeWindow": "טווח זמן",
+    "selectedProgress": "התקדמות האוטובוס שנבחר",
+    "progress": "{{bus}} · {{status}} · מסלול דהוי: נסיעה שהושלמה",
+    "departs": "יוצא {{time}}",
+    "completed": "הנסיעה הסתיימה",
+    "estimatedLocation": "מיקום משוער לפי לוח הזמנים",
+    "selectBus": "בחרו אוטובוס בלוח הזמנים כדי להדגיש את מסלולו ולצפות בהתקדמותו.",
+    "demoBuses": "{{count}} אוטובוסים לדוגמה",
+    "now": "עכשיו {{time}} · {{past}}% עבר / {{future}}% עתיד"
+  },
+  "sorting": {
+    "label": "מיון לפי",
+    "group": "מיון הטבלה",
+    "unsorted": "ללא מיון",
+    "descending": "סדר יורד",
+    "ascending": "סדר עולה",
+    "switchToAscending": "מיון יורד; מעבר לסדר עולה",
+    "switchToDescending": "מיון עולה; מעבר לסדר יורד",
+    "selectColumn": "יש לבחור תחילה עמודה למיון",
+    "resizeColumn": "שינוי רוחב עמודת {{column}}"
+  },
+  "time": {
+    "dueNow": "מגיע עכשיו",
+    "minutesSeconds": "{{minutes}} דקות ו־{{seconds}} שניות",
+    "seconds": "{{seconds}} שניות",
+    "in": "בעוד {{duration}}",
+    "ago": "לפני {{duration}}"
+  },
+  "menu": {
+    "actions": "פעולות עבור {{bus}}",
+    "stopsList": "רשימת תחנות"
+  },
+  "stops": {
+    "stop": "תחנה",
+    "scheduledArrival": "זמן הגעה מתוכנן",
+    "fromNow": "זמן מעכשיו",
+    "busStops": "תחנות האוטובוס {{bus}}",
+    "title": "{{bus}} · תחנות קו {{route}}",
+    "close": "סגירת חלון התחנות",
+    "description": "{{route}} · {{count}} תחנות · זמני ההגעה מתעדכנים בכל שנייה",
+    "done": "סיום"
+  },
+  "editor": {
+    "resizePanels": "שינוי גודל חלוניות הפריסה",
+    "tools": "כלי עריכת פריסה",
+    "properties": "מאפיינים",
+    "addPalette": "הוספת פריסה או מודול",
+    "add": "הוספת {{name}}",
+    "remove": "הסרת {{name}}",
+    "selectElement": "בחרו חלונית או מודול בפריסה או בעץ הרכיבים.",
+    "name": "שם",
+    "panelSplit": "חלוקת חלוניות (%)",
+    "invalidSplit": "יש להזין אחוז בין {{min}} ל־{{max}}.",
+    "layoutStyle": "סגנון פריסה",
+    "removeLayout": "הסרת פריסה",
+    "noModuleOptions": "למודול זה אין הגדרות לעריכה. בחרו את החלונית המכילה כדי לשנות גודל או כיוון.",
+    "elements": "רכיבים",
+    "palette": {
+      "layout": "פריסה",
+      "module-map": "מפה",
+      "module-entity-list": "רשימה",
+      "module-bus-schedule": "לוח זמני אוטובוסים",
+      "module-route-map": "מפת קווים"
+    },
+    "fields": {
+      "margin": "שוליים חיצוניים",
+      "padding": "שוליים פנימיים",
+      "border": "גבול",
+      "display": "תצוגה",
+      "flexDirection": "כיוון",
+      "flex": "גמישות",
+      "alignContent": "יישור תוכן",
+      "alignItems": "יישור פריטים",
+      "alignSelf": "יישור עצמי",
+      "justifyContent": "פיזור תוכן"
+    }
+  },
+  "map": {
+    "title": "מפת קווי האוטובוסים",
+    "stop": "{{route}} · תחנה {{number}}",
+    "estimated": "משוער",
+    "controls": "פקדי המפה",
+    "fitAll": "הצגת כל הקווים",
+    "fitAllTitle": "הצגת כל הקווים עם שוליים של 10%",
+    "fitSelected": "הצגת הקו הנבחר",
+    "fitSelectedTitle": "הצגת הקו הנבחר עם שוליים של 10%",
+    "selectBus": "בחרו אוטובוס בלוח הזמנים להצגת מסלולו"
+  },
+  "demo": {
+    "Coast Connector": "קו החוף",
+    "University Line": "קו האוניברסיטה",
+    "Harbor Express": "קו הנמל",
+    "East-West Link": "קו מזרח־מערב",
+    "South Loop": "הקו הדרומי",
+    "Old North": "הצפון הישן",
+    "Dizengoff": "דיזנגוף",
+    "City Hall": "העירייה",
+    "Rothschild": "רוטשילד",
+    "Jaffa Gate": "שער יפו",
+    "University": "האוניברסיטה",
+    "Ramat Aviv": "רמת אביב",
+    "Park North": "צפון הפארק",
+    "Habima": "הבימה",
+    "Central Station": "התחנה המרכזית",
+    "Port East": "מזרח הנמל",
+    "Market Square": "כיכר השוק",
+    "Allenby": "אלנבי",
+    "Florentin": "פלורנטין",
+    "Jaffa South": "דרום יפו",
+    "Givatayim": "גבעתיים",
+    "Azrieli": "עזריאלי",
+    "Sarona": "שרונה",
+    "Neve Tzedek": "נווה צדק"
+  }
 }

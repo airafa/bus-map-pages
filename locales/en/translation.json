@@ -1,4 +1,99 @@
 {
   "project": "Bus Map",
-  "app": "Transit Operations"
+  "app": "Transit Operations",
+  "header": {
+    "language": "Language",
+    "theme": "Theme",
+    "editorMode": "Editor mode",
+    "menu": "Dashboard menu",
+    "links": "Dashboard links",
+    "designDocs": "Design system docs"
+  },
+  "languages": {
+    "en": "English",
+    "he": "עברית"
+  },
+  "schedule": {
+    "bus": "Bus",
+    "route": "Route",
+    "stops": "Stops",
+    "timeline": "Timeline",
+    "timelineActual": "{{bus}}: planned trip above, simulated actual trip below; delay about {{delay}} minutes. Orange to red indicates increasing delay.",
+    "timelinePending": "{{bus}}: planned trip above; simulated actual trip appears after departure.",
+    "forecastStops": "Forecast stops: {{stops}}.",
+    "forecastLegend": "Lighter line and circles: forecast arrivals",
+    "demoDelayLegend": "Simulated delay: >1 min orange, >2 orange-red, >3 near red, >4 red",
+    "oneHour": "1 hour",
+    "twoHours": "2 hours",
+    "threeHours": "3 hours",
+    "title": "Bus schedule",
+    "timeWindow": "Time window",
+    "selectedProgress": "Selected bus progress",
+    "progress": "{{bus}} · {{status}} · Faded route: traveled",
+    "departs": "Departs {{time}}",
+    "completed": "Trip completed",
+    "estimatedLocation": "Estimated location from schedule",
+    "selectBus": "Select a bus in the schedule to highlight its route and view its progress.",
+    "demoBuses": "{{count}} demo buses",
+    "now": "Now {{time}} · {{past}}% past / {{future}}% future"
+  },
+  "sorting": {
+    "label": "Sort by",
+    "group": "Table sorting",
+    "unsorted": "Unsorted",
+    "descending": "Descending",
+    "ascending": "Ascending",
+    "switchToAscending": "Sort descending; switch to ascending",
+    "switchToDescending": "Sort ascending; switch to descending",
+    "selectColumn": "Select a sort column first",
+    "resizeColumn": "Resize {{column}} column"
+  },
+  "time": {
+    "dueNow": "Due now",
+    "minutesSeconds": "{{minutes}}m {{seconds}}s",
+    "seconds": "{{seconds}}s",
+    "in": "In {{duration}}",
+    "ago": "{{duration}} ago"
+  },
+  "menu": {
+    "actions": "{{bus}} actions",
+    "stopsList": "Bus stops list"
+  },
+  "stops": {
+    "stop": "Stop",
+    "scheduledArrival": "Scheduled arrival",
+    "fromNow": "From now",
+    "busStops": "{{bus}} bus stops",
+    "title": "{{bus}} · {{route}} stops",
+    "close": "Close bus stops dialog",
+    "description": "{{route}} · {{count}} stops · Scheduled times, updated every second",
+    "done": "Done"
+  },
+  "editor": {
+    "resizePanels": "Resize layout panels",
+    "tools": "Layout editor tools",
+    "properties": "Properties",
+    "addPalette": "Add layout or module",
+    "add": "Add {{name}}",
+    "remove": "Remove {{name}}",
+    "selectElement": "Select a panel or module in the layout or Elements tree.",
+    "name": "Name",
+    "panelSplit": "Panel split (%)",
+    "invalidSplit": "Enter a percentage between {{min}} and {{max}}.",
+    "layoutStyle": "Layout style",
+    "removeLayout": "Remove layout",
+    "noModuleOptions": "This module has no editable configuration. Select its containing panel to change sizing or direction.",
+    "elements": "Elements"
+  },
+  "map": {
+    "title": "Bus routes map",
+    "stop": "{{route}} · Stop {{number}}",
+    "estimated": "Estimated",
+    "controls": "Map view controls",
+    "fitAll": "Fit all routes",
+    "fitAllTitle": "Fit all routes with 10% padding",
+    "fitSelected": "Fit selected bus route",
+    "fitSelectedTitle": "Fit selected bus route with 10% padding",
+    "selectBus": "Select a bus in the schedule to fit its route"
+  }
 }
