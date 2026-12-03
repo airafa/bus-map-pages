@@ -1,1 +1,0 @@
-export{t as default}from"./module.index-CeN0s0Rv.js";
