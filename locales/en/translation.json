@@ -21,8 +21,6 @@
     "timelineActual": "{{bus}}: planned trip above, simulated actual trip below; delay about {{delay}} minutes. Orange to red indicates increasing delay.",
     "timelinePending": "{{bus}}: planned trip above; simulated actual trip appears after departure.",
     "forecastStops": "Forecast stops: {{stops}}.",
-    "forecastLegend": "Lighter line and circles: forecast arrivals",
-    "demoDelayLegend": "Simulated delay: >1 min orange, >2 orange-red, >3 near red, >4 red",
     "oneHour": "1 hour",
     "twoHours": "2 hours",
     "threeHours": "3 hours",
@@ -39,6 +37,15 @@
   },
   "sorting": {
     "label": "Sort by",
+    "columns": {
+      "bus": "Sort by bus",
+      "route": "Sort by route",
+      "stops": "Sort by number of stops",
+      "timeline": "Sort by departure",
+      "stop": "Sort by stop",
+      "arrival": "Sort by scheduled arrival",
+      "fromNow": "Sort by time remaining"
+    },
     "group": "Table sorting",
     "unsorted": "Unsorted",
     "descending": "Descending",
