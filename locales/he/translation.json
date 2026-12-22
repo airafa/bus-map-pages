@@ -2,6 +2,12 @@
   "project": "מפת אוטובוסים",
   "app": "ניהול תחבורה",
   "header": {
+    "view": "תצוגה",
+    "viewOptions": {
+      "both": "מפה וטבלה",
+      "map": "מפה בלבד",
+      "table": "טבלה בלבד"
+    },
     "language": "שפה",
     "theme": "ערכת נושא",
     "editorMode": "מצב עריכה",

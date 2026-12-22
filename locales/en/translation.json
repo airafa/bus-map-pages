@@ -2,6 +2,12 @@
   "project": "Bus Map",
   "app": "Transit Operations",
   "header": {
+    "view": "View",
+    "viewOptions": {
+      "both": "Map and table",
+      "map": "Map only",
+      "table": "Table only"
+    },
     "language": "Language",
     "theme": "Theme",
     "editorMode": "Editor mode",
