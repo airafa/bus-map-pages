@@ -13,7 +13,8 @@
     "editorMode": "Editor mode",
     "menu": "Dashboard menu",
     "links": "Dashboard links",
-    "designDocs": "Design system docs"
+    "designDocs": "Design system docs",
+    "appDocs": "Documentation"
   },
   "languages": {
     "en": "English",

@@ -13,7 +13,8 @@
     "editorMode": "מצב עריכה",
     "menu": "תפריט ראשי",
     "links": "קישורי המערכת",
-    "designDocs": "תיעוד מערכת העיצוב"
+    "designDocs": "תיעוד מערכת העיצוב",
+    "appDocs": "תיעוד המערכת"
   },
   "languages": {
     "en": "English",
