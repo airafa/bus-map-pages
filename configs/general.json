@@ -12,7 +12,11 @@
       "display": "flex",
       "flex": 1,
       "flexShrink": 0,
-      "minHeight": 0
+      "minHeight": 0,
+      "--split-divider-width": "8px",
+      "--split-divider-hover-width": "14px",
+      "--split-divider-background": "var(--color-surface-canvas)",
+      "--split-divider-hover-background": "linear-gradient(to bottom, var(--color-surface-canvas), color-mix(in srgb, var(--color-surface-canvas) 91%, white), var(--color-surface-canvas))"
     },
     "droppable": false,
     "layoutElementType": "LAYOUT",

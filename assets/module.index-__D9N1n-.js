@@ -1,1 +1,0 @@
-export{t as default}from"./module.index-DQD7LyY2.js";
