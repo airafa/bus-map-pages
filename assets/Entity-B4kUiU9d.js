@@ -1,1 +1,0 @@
-import{Et as e,Tt as t}from"./index-BCRwySbu.js";var n=t=>t.feature.geometry.type===e,r=e=>e.feature.geometry.type===t;export{n,r as t};

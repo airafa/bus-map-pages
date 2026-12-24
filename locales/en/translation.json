@@ -21,6 +21,16 @@
     "he": "עברית"
   },
   "schedule": {
+    "editColumns": "Edit columns",
+    "routeName": "Route name",
+    "departureMinute": "Departure minute",
+    "cancelColumns": "Cancel",
+    "confirmColumns": "Confirm",
+    "selectAllColumns": "Select all",
+    "reorderColumn": "Reorder {{column}} (Alt+ArrowUp or Alt+ArrowDown)",
+    "moveColumnUp": "Move {{column}} up",
+    "moveColumnDown": "Move {{column}} down",
+    "columnPreferenceError": "Column preferences could not be restored or saved. Confirm the editor again to retry saving.",
     "bus": "Bus",
     "route": "Route",
     "stops": "Stops",

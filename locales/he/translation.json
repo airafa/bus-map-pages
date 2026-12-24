@@ -29,6 +29,16 @@
     "gradianto-midnight": "גרדיאנטו כחול חצות"
   },
   "schedule": {
+    "editColumns": "עריכת עמודות",
+    "routeName": "שם הקו",
+    "departureMinute": "דקת יציאה",
+    "cancelColumns": "ביטול",
+    "confirmColumns": "אישור",
+    "selectAllColumns": "בחירת הכל",
+    "reorderColumn": "סידור {{column}} מחדש (Alt+חץ למעלה או Alt+חץ למטה)",
+    "moveColumnUp": "הזזת {{column}} למעלה",
+    "moveColumnDown": "הזזת {{column}} למטה",
+    "columnPreferenceError": "לא ניתן היה לשחזר או לשמור את העדפות העמודות. אשרו שוב בעורך כדי לנסות לשמור שוב.",
     "bus": "אוטובוס",
     "route": "קו",
     "stops": "תחנות",
