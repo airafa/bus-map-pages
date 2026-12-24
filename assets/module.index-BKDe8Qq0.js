@@ -1,1 +1,0 @@
-export{t as default}from"./module.index-D6p2TbG3.js";

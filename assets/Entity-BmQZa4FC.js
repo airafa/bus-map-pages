@@ -1,0 +1,1 @@
+import{Dt as e,Ot as t}from"./index-Bd01CAAe.js";var n=e=>e.feature.geometry.type===t,r=t=>t.feature.geometry.type===e;export{n,r as t};
