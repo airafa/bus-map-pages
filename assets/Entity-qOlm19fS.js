@@ -1,1 +1,0 @@
-import{Dt as e,Et as t}from"./index-B5Lal-fJ.js";var n=t=>t.feature.geometry.type===e,r=e=>e.feature.geometry.type===t;export{n,r as t};

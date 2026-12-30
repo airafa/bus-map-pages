@@ -1,0 +1,1 @@
+import{Dt as e,Et as t}from"./index-CcbL2U-_.js";var n=t=>t.feature.geometry.type===e,r=e=>e.feature.geometry.type===t;export{n,r as t};
